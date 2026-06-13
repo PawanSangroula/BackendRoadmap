@@ -1,2 +1,3 @@
 # BackendRoadmap
-I am following backend developer roadmap that is given to me by Claude ai that will be completed in one year. I will be uploading all the projects that I have made during this roadmap.
+I am following backend developer roadmap that is given to me by Claude ai which will be completed by one year. I will be uploading all the projects that I have made throughout this journey. 
+
